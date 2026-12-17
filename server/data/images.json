@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "958b5594-9699-459e-bdb8-6526b53f28b2",
+    "imageUrl": "/uploads/img-1797492432254-tezgyx.jpg",
+    "fileName": "img-1797492432254-tezgyx.jpg",
+    "prompt": "Mountain view",
+    "author": "pritam patel",
+    "createdAt": "2026-12-17T07:27:12.256Z",
+    "updatedAt": "2026-12-17T07:27:12.256Z"
+  },
+  {
+    "_id": "251e43fd-79c5-4b8e-8cf1-f36637b726f2",
+    "imageUrl": "/uploads/img-1797492738690-4v8foc.jpg",
+    "fileName": "img-1797492738690-4v8foc.jpg",
+    "prompt": "mountain view",
+    "author": "pritam patel",
+    "createdAt": "2026-12-17T07:32:18.693Z",
+    "updatedAt": "2026-12-17T07:32:18.693Z"
+  }
+]

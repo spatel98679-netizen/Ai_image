@@ -2,11 +2,16 @@ import axios from "axios";
 import "dotenv/config";
 
 export const generateImage = async (prompt) => {
+  const accessKey = process.env.UNSPLASH_ACCESS_KEY || process.env.access;
+  if (!accessKey) {
+    return new Error("Missing Unsplash API key (UNSPLASH_ACCESS_KEY)");
+  }
+
   try {
     const res = await axios.get(`https://api.unsplash.com/search/photos`, {
       params: {
         query: prompt,
-        client_id: process.env.UNSPLASH_ACCESS_KEY,
+        client_id: accessKey,
         per_page: 1,
         page: 1,
       },

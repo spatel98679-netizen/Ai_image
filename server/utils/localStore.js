@@ -1,8 +1,11 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import axios from "axios";
 
-const UPLOAD_DIR = path.join(process.cwd(), "public", "uploads");
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const UPLOAD_DIR = path.resolve(__dirname, "..", "public", "uploads");
 
 /**
  * Download a remote image URL and save it locally.

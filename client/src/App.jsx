@@ -19,6 +19,6 @@ export default function App() {
         </Suspense>
 
       </Router>
-    </div>
-  );
+    </div>
+  );
 }
