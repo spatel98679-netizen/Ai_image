@@ -2,32 +2,42 @@ import axios from "axios";
 import "dotenv/config";
 
 export const generateImage = async (prompt) => {
-  const accessKey = process.env.UNSPLASH_ACCESS_KEY || process.env.access;
-  if (!accessKey) {
+  const keys = [process.env.UNSPLASH_ACCESS_KEY, process.env.access].filter(
+    (key, idx, arr) => key && arr.indexOf(key) === idx
+  );
+  if (keys.length === 0) {
     return new Error("Missing Unsplash API key (UNSPLASH_ACCESS_KEY)");
   }
 
-  try {
-    const res = await axios.get(`https://api.unsplash.com/search/photos`, {
-      params: {
-        query: prompt,
-        client_id: accessKey,
-        per_page: 1,
-        page: 1,
-      },
-    });
+  let lastError;
+  for (const accessKey of keys) {
+    try {
+      const res = await axios.get(`https://api.unsplash.com/search/photos`, {
+        params: {
+          query: prompt,
+          client_id: accessKey,
+          per_page: 1,
+          page: 1,
+        },
+      });
 
-    const first = res.data?.results?.[0];
-    if (!first) {
-      return new Error("No image results found for this prompt");
+      const first = res.data?.results?.[0];
+      if (!first) {
+        return new Error("No image results found for this prompt");
+      }
+
+      console.log("Unsplash image URL:", first.urls.regular);
+      return first.urls.regular; // remote URL string
+    } catch (error) {
+      lastError = error;
+      console.log("Unsplash error:", error.response?.data || error.message);
+      if (error.response?.status !== 401) {
+        break;
+      }
     }
-
-    console.log("Unsplash image URL:", first.urls.regular);
-    return first.urls.regular; // remote URL string
-  } catch (error) {
-    console.log("Unsplash error:", error.response?.data || error.message);
-    return new Error(error.message || "Unsplash request failed");
   }
+
+  return new Error(lastError?.message || "Unsplash request failed");
 };
 
 // 🎨 Generate image using ImagePig API
