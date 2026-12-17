@@ -16,5 +16,68 @@
     "author": "pritam patel",
     "createdAt": "2026-12-17T07:32:18.693Z",
     "updatedAt": "2026-12-17T07:32:18.693Z"
+  },
+  {
+    "_id": "4b695747-9b18-4f1d-92b1-3f7b9009b06b",
+    "imageUrl": "/uploads/img-1797493938532-sjouuj.jpg",
+    "fileName": "img-1797493938532-sjouuj.jpg",
+    "prompt": "Krishna god",
+    "author": "pritam patel",
+    "createdAt": "2026-12-17T07:52:18.535Z",
+    "updatedAt": "2026-12-17T07:52:18.535Z"
+  },
+  {
+    "_id": "1d54b0d6-1d4b-4ae9-855f-e78d1cbdaefa",
+    "imageUrl": "/uploads/img-1797493975188-3ufp58.jpg",
+    "fileName": "img-1797493975188-3ufp58.jpg",
+    "prompt": "statue of fountains",
+    "author": "pritam patel",
+    "createdAt": "2026-12-17T07:52:55.193Z",
+    "updatedAt": "2026-12-17T07:52:55.193Z"
+  },
+  {
+    "_id": "f4eebd36-9b8c-4d8f-98d8-757ec13c2fdf",
+    "imageUrl": "/uploads/img-1797494795259-1k6xpj.jpg",
+    "fileName": "img-1797494795259-1k6xpj.jpg",
+    "prompt": "shiv ji image",
+    "author": "pritam patel",
+    "createdAt": "2026-12-17T08:06:35.266Z",
+    "updatedAt": "2026-12-17T08:06:35.266Z"
+  },
+  {
+    "_id": "2c1625ce-767a-41f7-b875-f9fe4e2653e5",
+    "imageUrl": "/uploads/img-1797494968165-oatew4.jpg",
+    "fileName": "img-1797494968165-oatew4.jpg",
+    "prompt": "Forest",
+    "author": "pritam patel",
+    "createdAt": "2026-12-17T08:09:28.172Z",
+    "updatedAt": "2026-12-17T08:09:28.172Z"
+  },
+  {
+    "_id": "b2436683-8bfc-4887-9362-aff5f55edd16",
+    "imageUrl": "/uploads/img-1797494986690-w8vs5b.jpg",
+    "fileName": "img-1797494986690-w8vs5b.jpg",
+    "prompt": "Image of a cat.",
+    "author": "pritam patel",
+    "createdAt": "2026-12-17T08:09:46.695Z",
+    "updatedAt": "2026-12-17T08:09:46.695Z"
+  },
+  {
+    "_id": "8e3da392-38cf-4791-8e8f-602f2b297330",
+    "imageUrl": "/uploads/img-1797495585265-ijt13y.jpg",
+    "fileName": "img-1797495585265-ijt13y.jpg",
+    "prompt": "hanumn ji",
+    "author": "pritam patel",
+    "createdAt": "2026-12-17T08:19:45.271Z",
+    "updatedAt": "2026-12-17T08:19:45.271Z"
+  },
+  {
+    "_id": "22b7d6e5-a221-4b7f-bedc-c2d2fb17f4d8",
+    "imageUrl": "/uploads/img-1797496315662-jrso8i.jpg",
+    "fileName": "img-1797496315662-jrso8i.jpg",
+    "prompt": "hggf",
+    "author": "pritam patel",
+    "createdAt": "2026-12-17T08:31:55.669Z",
+    "updatedAt": "2026-12-17T08:31:55.669Z"
   }
 ]
